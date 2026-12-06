@@ -26,7 +26,3 @@ dutch-corner/\
         tuttu-cream-cheese.webp\
         tuttu-nutella.webp\
 \
-TO DO BEFORE SUBMITTING\
-1. Save the logo and dessert photos from dutchcorner.in into the images folder and rename them to match the names above.\
-2. Replace every [TO REPLACE] (prices, descriptions, outlet addresses, 6th outlet area, email in contact.html).\
-3. Confirm the opening days with the owner.}
